@@ -6,7 +6,7 @@ const Footer = () => {
     return (
         <footer className="bg-foreground text-background">
             <div className="container-custom section-padding">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
                     {/* Company Info */}
                     <div>
                         <div className="flex items-center gap-2 mb-6">
@@ -47,7 +47,7 @@ const Footer = () => {
                     </div>
 
                     {/* Products */}
-                    <div>
+                    {/* <div>
                         <h3 className="font-heading font-bold text-lg mb-6">Our Products</h3>
                         <ul className="space-y-3">
                             {[
@@ -68,7 +68,7 @@ const Footer = () => {
                                 </li>
                             ))}
                         </ul>
-                    </div>
+                    </div> */}
 
                     {/* Contact Info */}
                     <div>
@@ -103,14 +103,14 @@ const Footer = () => {
                     <p className="text-background/50 text-sm">
                         © {new Date().getFullYear()} Wallmart Paints. All rights reserved.
                     </p>
-                    <div className="flex gap-6">
+                    {/* <div className="flex gap-6">
                         <a href="#" className="text-background/50 hover:text-primary-light transition-colors text-sm">
                             Privacy Policy
                         </a>
                         <a href="#" className="text-background/50 hover:text-primary-light transition-colors text-sm">
                             Terms of Service
                         </a>
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </footer>
