@@ -20,7 +20,6 @@ import TestimonialCard from "@/components/TestimonialCard";
 import CTA from "@/components/CTA";
 
 import heroHome from "@/assets/hero-home.jpg";
-// import heroHome from "@/as"
 import productDecorative from "@/assets/product-decorative.jpg";
 import productIndustrial from "@/assets/product-industrial.jpg";
 import productSpecialty from "@/assets/product-specialty.jpg";
