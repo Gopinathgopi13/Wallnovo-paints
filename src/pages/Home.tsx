@@ -89,21 +89,21 @@ const products = [
 const testimonials = [
     {
         name: "Rajesh Kumar",
-        company: "Kumar Constructions",
+        company: "",
         industry: "Construction",
-        quote: "Wallmart Paints has been our trusted partner for over 5 years. Their quality and consistency are unmatched in the industry.",
+        quote: "Wallmart Paints has been our trusted partner for over 4 years. Their quality and consistency are unmatched in the industry.",
         rating: 5,
     },
     {
-        name: "Priya Sharma",
-        company: "TechFab Industries",
+        name: "Priya",
+        company: "",
         industry: "Manufacturing",
-        quote: "The anti-corrosive coatings from Wallmart have significantly extended the life of our equipment. Excellent technical support!",
+        quote: "The anti-corrosive coatings from Wallmart have significantly extended the life of our equipment. Excellent support!",
         rating: 5,
     },
     {
-        name: "Amit Patel",
-        company: "Patel Interiors",
+        name: "Naveen Kumar",
+        company: "",
         industry: "Interior Design",
         quote: "Beautiful finishes and amazing color options. Our clients love the premium feel of Wallmart decorative paints.",
         rating: 5,
@@ -147,7 +147,7 @@ const Home = () => {
                                 Our products are developed using carefully selected raw materials and strict quality control processes to ensure long-lasting protection and consistent results.
                             </p>
                             <ul className="space-y-3 mb-8">
-                                {["ISO 9001:2015 Certified", "20+ Years of Experience", "Pan-India Distribution", "Technical Support Team"].map((item, i) => (
+                                {["4+ Years of Experience", "Pan-India Distribution",].map((item, i) => (
                                     <li key={i} className="flex items-center gap-3">
                                         <CheckCircle className="w-5 h-5 text-primary" />
                                         <span className="text-foreground">{item}</span>

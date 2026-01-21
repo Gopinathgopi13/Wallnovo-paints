@@ -79,7 +79,7 @@ const Footer = () => {
                                 <span className="text-background/70 text-sm">
                                     Plot No.147, TANSIDCO Industrial Estate,<br />
                                     Periyakolapadi, Chengam to,<br />
-                                    Thiruvannamalai Dt, Tamil Nadu - 606704
+                                    Tiruvannamalai Dt, Tamil Nadu - 606704
                                 </span>
                             </li>
                             <li className="flex items-center gap-3">

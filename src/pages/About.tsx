@@ -7,11 +7,7 @@ import CTA from "@/components/CTA";
 import heroAbout from "@/assets/hero-about.jpg";
 
 const timeline = [
-    // { year: "2003", title: "Foundation", description: "Wallmart Paints was established with a vision to provide quality coatings." },
-    // { year: "2008", title: "First Expansion", description: "Expanded manufacturing capacity and introduced industrial coatings line." },
-    // { year: "2014", title: "ISO Certification", description: "Achieved ISO 9001:2015 certification for quality management systems." },
-    // { year: "2018", title: "R&D Center", description: "Inaugurated advanced R&D facility for product innovation." },
-    { year: "2025", title: "Store Opened", description: "Opened our first store in Thiruvannamalai." },
+    { year: "2021", title: "Store Opened", description: "Opened our first store in Tiruvannamalai." },
 ];
 
 const values = [
@@ -25,11 +21,6 @@ const values = [
         title: "Customer Focus",
         description: "Our customers are at the heart of everything we do. We listen, understand, and deliver.",
     },
-    // {
-    //     icon: Beaker,
-    //     title: "Innovation",
-    //     description: "Continuous R&D investment to develop cutting-edge formulations and sustainable solutions.",
-    // },
     {
         icon: Shield,
         title: "Integrity",
@@ -38,10 +29,10 @@ const values = [
 ];
 
 const stats = [
-    { value: "20+", label: "Years Experience" },
-    { value: "500+", label: "Products" },
-    { value: "1000+", label: "Happy Clients" },
-    { value: "25", label: "States Covered" },
+    { value: "4+", label: "Years Experience" },
+    { value: "200+", label: "Products" },
+    { value: "500+", label: "Happy Clients" },
+    // { value: "2", label: "States Covered" },
 ];
 
 const About = () => {
@@ -59,7 +50,7 @@ const About = () => {
             {/* Stats Section */}
             <section className="bg-gradient-primary py-12">
                 <div className="container-custom">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
                         {stats.map((stat, index) => (
                             <motion.div
                                 key={stat.label}

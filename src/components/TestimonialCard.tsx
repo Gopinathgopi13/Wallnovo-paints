@@ -3,7 +3,7 @@ import { Star, Quote } from "lucide-react";
 
 interface TestimonialCardProps {
     name: string;
-    company: string;
+    company: string | null | undefined;
     industry: string;
     quote: string;
     rating: number;

@@ -12,13 +12,13 @@ const testimonials = [
         role: "Project Manager",
         company: "Kumar Constructions Pvt. Ltd.",
         industry: "Construction",
-        quote: "Wallmart Paints has been our trusted partner for over 5 years. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
+        quote: "Wallmart Paints has been our trusted partner for over 4 years. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
         rating: 5,
     },
     {
-        name: "Priya Sharma",
+        name: "Priya",
         role: "Maintenance Head",
-        company: "TechFab Industries",
+        // company: "TechFab Industries",
         industry: "Manufacturing",
         quote: "The anti-corrosive coatings from Wallmart have significantly extended the life of our equipment. We've seen a 40% reduction in maintenance costs. Excellent product quality and technical support!",
         rating: 5,
@@ -26,7 +26,7 @@ const testimonials = [
     {
         name: "Amit Patel",
         role: "Owner",
-        company: "Patel Interiors",
+        // company: "Patel Interiors",
         industry: "Interior Design",
         quote: "Beautiful finishes and amazing color options. Our clients love the premium feel of Wallmart decorative paints. The texture range is particularly impressive.",
         rating: 5,
@@ -98,10 +98,10 @@ const Testimonials = () => {
                 <div className="container-custom">
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         {[
-                            { value: "1000+", label: "Satisfied Clients" },
+                            { value: "500+", label: "Satisfied Clients" },
                             { value: "4.8/5", label: "Average Rating" },
                             { value: "98%", label: "Would Recommend" },
-                            { value: "20+", label: "Years of Trust" },
+                            { value: "4+", label: "Years of Trust" },
                         ].map((stat, index) => (
                             <motion.div
                                 key={stat.label}
