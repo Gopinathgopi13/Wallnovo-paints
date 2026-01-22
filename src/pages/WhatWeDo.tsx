@@ -10,6 +10,9 @@ import heroImage from "@/assets/hero-products.jpg";
 import productDecorative from "@/assets/product-decorative.jpg";
 import productIndustrial from "@/assets/product-industrial.jpg";
 import productSpecialty from "@/assets/product-specialty.jpg";
+import productInteriorLuxury from "@/assets/product-interior-luxury.png";
+import productExteriorWeather from "@/assets/product-exterior-weather.png";
+import productExteriorDurable from "@/assets/product-exterior-durable.png";
 
 const interiorProducts = [
     {
@@ -25,7 +28,7 @@ const interiorProducts = [
     {
         title: "Hi-Fi",
         features: ["Ceramic Finish", "High Sheen", "Washable", "High Stain Guard", "Anti Fungal"],
-        image: productDecorative,
+        image: productInteriorLuxury,
     },
     {
         title: "Enamels",
@@ -45,17 +48,17 @@ const exteriorProducts = [
     {
         title: "Action 5",
         features: ["Elastomeric", "Dirt Resistance", "UV Protection", "Anti Algae", "Water Resistance"],
-        image: productSpecialty,
+        image: productExteriorWeather,
     },
     {
         title: "Bolt",
         features: ["UV Protection", "Dirt Resistance", "Anti Algae", "Non Yellowing"],
-        image: productDecorative,
+        image: productExteriorDurable,
     },
     {
         title: "Shadow",
         features: ["Tough Film", "Good Adhesion", "Durable", "Non Yellowing"],
-        image: productIndustrial,
+        image: productExteriorDurable,
     },
 ];
 

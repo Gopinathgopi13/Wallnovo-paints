@@ -12,6 +12,7 @@ import {
     CheckCircle
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { yearsOfExperience } from "@/lib/utils";
 
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
@@ -117,7 +118,7 @@ const Home = () => {
             <Hero
                 title="Welcome to WALLMART PAINTS"
                 subtitle="Premium Paint Solutions"
-                description="Durability • Performance • Superior Finish — Trusted by industries across India for over two decades."
+                description={`Durability • Performance • Superior Finish — Trusted by industries across India for ${yearsOfExperience}+ years.`}
                 ctaText="View Our Products"
                 ctaLink="/products"
                 backgroundImage={heroHome}
@@ -147,7 +148,7 @@ const Home = () => {
                                 Our products are developed using carefully selected raw materials and strict quality control processes to ensure long-lasting protection and consistent results.
                             </p>
                             <ul className="space-y-3 mb-8">
-                                {["4+ Years of Experience", "Pan-India Distribution",].map((item, i) => (
+                                {[`${yearsOfExperience}+ Years of Experience`, "Pan-India Distribution",].map((item, i) => (
                                     <li key={i} className="flex items-center gap-3">
                                         <CheckCircle className="w-5 h-5 text-primary" />
                                         <span className="text-foreground">{item}</span>

@@ -1,10 +1,12 @@
 import { motion } from "framer-motion";
 import { Target, Eye, Award, Users, Factory, Beaker, Shield, CheckCircle } from "lucide-react";
+import { yearsOfExperience } from "@/lib/utils";
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
 import CTA from "@/components/CTA";
 
 import heroAbout from "@/assets/hero-about.jpg";
+import labResearchV2 from "@/assets/lab-research-v2.png";
 
 const timeline = [
     { year: "2021", title: "Store Opened", description: "Opened our first store in Tiruvannamalai." },
@@ -29,7 +31,7 @@ const values = [
 ];
 
 const stats = [
-    { value: "4+", label: "Years Experience" },
+    { value: `${yearsOfExperience}+`, label: "Years Experience" },
     { value: "200+", label: "Products" },
     { value: "500+", label: "Happy Clients" },
     // { value: "2", label: "States Covered" },
@@ -42,7 +44,7 @@ const About = () => {
             <Hero
                 title="Building Trust Through Quality"
                 subtitle="About Us"
-                description="Two decades of excellence in paint manufacturing — committed to innovation, quality, and customer satisfaction."
+                description={`${yearsOfExperience}+ years of excellence in paint manufacturing — committed to innovation, quality, and customer satisfaction.`}
                 backgroundImage={heroAbout}
                 height="medium"
             />
@@ -112,14 +114,14 @@ const About = () => {
                         >
                             <div className="aspect-square rounded-2xl overflow-hidden">
                                 <img
-                                    src={heroAbout}
+                                    src={labResearchV2}
                                     alt="Our R&D Laboratory"
                                     className="w-full h-full object-cover"
                                 />
                             </div>
                             <div className="absolute -bottom-6 -left-6 bg-gradient-primary text-background p-6 rounded-xl shadow-xl">
                                 <Factory className="w-8 h-8 mb-2" />
-                                <p className="font-heading font-bold text-2xl">50,000+</p>
+                                <p className="font-heading font-bold text-2xl">20,000+</p>
                                 <p className="text-sm text-background/80">Sq. Ft. Facility</p>
                             </div>
                         </motion.div>

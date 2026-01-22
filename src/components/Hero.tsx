@@ -55,7 +55,7 @@ const Hero = ({
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: 0.1 }}
-                            className="text-primary-light font-medium mb-4 tracking-wide uppercase text-sm"
+                            className="inline-block px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white font-semibold tracking-wider uppercase text-sm mb-6 shadow-sm"
                         >
                             {subtitle}
                         </motion.p>

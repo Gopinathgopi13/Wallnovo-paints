@@ -25,7 +25,7 @@ const contactInfo = [
     {
         icon: MapPin,
         title: "Address",
-        details: ["Plot No.147, TANSIDCO Industrial Estate", "Periyakolapadi, Chengam to", "Tiruvannamalai Dt, Tamil Nadu - 606704"],
+        details: ["Plot No.147, TANSIDCO Industrial Estate", "Periyakolapadi, Chengam TK", "Tiruvannamalai DT, Tamil Nadu - 606704"],
     },
     {
         icon: Clock,

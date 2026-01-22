@@ -78,8 +78,8 @@ const Footer = () => {
                                 <MapPin className="w-5 h-5 text-primary-light mt-0.5 flex-shrink-0" />
                                 <span className="text-background/70 text-sm">
                                     Plot No.147, TANSIDCO Industrial Estate,<br />
-                                    Periyakolapadi, Chengam to,<br />
-                                    Tiruvannamalai Dt, Tamil Nadu - 606704
+                                    Periyakolapadi, Chengam TK,<br />
+                                    Tiruvannamalai DT, Tamil Nadu - 606704
                                 </span>
                             </li>
                             <li className="flex items-center gap-3">
