@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
-import logo from "@/assets/wallmart_dummy_logo.png";
+import logo from "@/assets/logo_wb.png";
 
 const Footer = () => {
     return (

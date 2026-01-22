@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/wallmart_dummy_logo.png";
+import logo from "@/assets/logo_wb.png";
 
 const navLinks = [
     { name: "Home", path: "/" },
@@ -26,7 +26,7 @@ const Navbar = () => {
                 <div className="flex items-center justify-between h-20">
                     {/* Logo */}
                     <Link to="/" className="flex items-center gap-2">
-                        <img src={logo} alt="Wallmart Paints" className="h-28 w-auto" />
+                        <img src={logo} alt="Wallmart Paints" className="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain" />
                     </Link>
 
                     {/* Desktop Navigation */}
