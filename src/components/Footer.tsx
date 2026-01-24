@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import logo from "@/assets/logo_wb.png";
 
 const Footer = () => {
@@ -16,7 +16,7 @@ const Footer = () => {
                             Leading manufacturer of high-quality decorative and industrial paints in India.
                             Committed to innovation, durability, and superior finish.
                         </p>
-                        <div className="flex gap-4">
+                        {/* <div className="flex gap-4">
                             {[Facebook, Linkedin, Twitter, Instagram].map((Icon, index) => (
                                 <a
                                     key={index}
@@ -26,7 +26,7 @@ const Footer = () => {
                                     <Icon className="w-5 h-5" />
                                 </a>
                             ))}
-                        </div>
+                        </div> */}
                     </div>
 
                     {/* Quick Links */}

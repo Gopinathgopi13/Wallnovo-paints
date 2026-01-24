@@ -1,18 +1,17 @@
 import { motion } from "framer-motion";
-import { Check, Shield, Clock, Palette, Award, Settings } from "lucide-react";
+import { Check, Shield, Palette, Award } from "lucide-react";
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
 import CTA from "@/components/CTA";
 
-// Dummy image for hero - reusing one from assets or a placeholder if needed
-// Assuming we can use existing assets or a generic one. Using hero-products for now.
 import heroImage from "@/assets/hero-products.jpg";
 import productDecorative from "@/assets/product-decorative.jpg";
-import productIndustrial from "@/assets/product-industrial.jpg";
-import productSpecialty from "@/assets/product-specialty.jpg";
-import productInteriorLuxury from "@/assets/product-interior-luxury.png";
-import productExteriorWeather from "@/assets/product-exterior-weather.png";
-import productExteriorDurable from "@/assets/product-exterior-durable.png";
+import enamel from "@/assets/enamel.webp";
+import feather from "@/assets/feather-image.jpg";
+import hifi from "@/assets/hi-fi.webp";
+import bold from "@/assets/bolt.jpg"
+import action5 from "@/assets/action5.webp"
+import shadow from "@/assets/shadow.jpg"
 
 const interiorProducts = [
     {
@@ -23,24 +22,23 @@ const interiorProducts = [
     {
         title: "Feather",
         features: ["Medium Sheen", "High Durable", "Stain Guard", "Anti Fungal"],
-        image: productSpecialty,
+        image: feather,
     },
     {
         title: "Hi-Fi",
-        features: ["Ceramic Finish", "High Sheen", "Washable", "High Stain Guard", "Anti Fungal"],
-        image: productInteriorLuxury,
+        features: ["Ceramic Finish", "High Sheen", "Water Repellant", "High Stain Guard", "Anti Fungal"],
+        image: hifi,
     },
     {
         title: "Enamels",
         features: [
-            "High Enamel Paint",
+            "Satin Enamel Paint",
             "High Gloss Paint",
-            "Synthetic Enamel",
-            "Zinc Chromate Primer",
-            "Red Oxide Primer",
-            "Aluminium Primer",
+            "Matte Enamel Paint",
+            "Exterior Furniture coating",
+            "Zinc Chromate Primer"
         ],
-        image: productIndustrial,
+        image: enamel,
     },
 ];
 
@@ -48,17 +46,17 @@ const exteriorProducts = [
     {
         title: "Action 5",
         features: ["Elastomeric", "Dirt Resistance", "UV Protection", "Anti Algae", "Water Resistance"],
-        image: productExteriorWeather,
+        image: action5,
     },
     {
         title: "Bolt",
         features: ["UV Protection", "Dirt Resistance", "Anti Algae", "Non Yellowing"],
-        image: productExteriorDurable,
+        image: bold,
     },
     {
         title: "Shadow",
         features: ["Tough Film", "Good Adhesion", "Durable", "Non Yellowing"],
-        image: productExteriorDurable,
+        image: shadow,
     },
 ];
 

@@ -7,8 +7,8 @@ import { componentTagger } from "lovable-tagger";
 export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
-    port: 8080,
-    allowedHosts: ["103dc404a339.ngrok-free.app"],
+    port: 5173,
+    allowedHosts: ["www.wallmartpaints.com", "wallmartpaints.com", "localhost"],
   },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {
