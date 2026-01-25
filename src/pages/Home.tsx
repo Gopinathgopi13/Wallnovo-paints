@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { ReviewForm } from "@/components/ReviewForm";
 import {
     Shield,
     Award,
@@ -11,8 +13,14 @@ import {
     ArrowRight,
     CheckCircle
 } from "lucide-react";
+import {
+    Carousel,
+    CarouselContent,
+    CarouselItem,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 import { Button } from "@/components/ui/button";
-import { yearsOfExperience } from "@/lib/utils";
+
 
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
@@ -87,38 +95,34 @@ const products = [
     },
 ];
 
-const testimonials = [
-    {
-        name: "Rajesh Kumar",
-        company: "",
-        industry: "Construction",
-        quote: "Wallmart Paints has been our trusted partner for over 4 years. Their quality and consistency are unmatched in the industry.",
-        rating: 5,
-    },
-    {
-        name: "Priya",
-        company: "",
-        industry: "Manufacturing",
-        quote: "The anti-corrosive coatings from Wallmart have significantly extended the life of our equipment. Excellent support!",
-        rating: 5,
-    },
-    {
-        name: "Naveen Kumar",
-        company: "",
-        industry: "Interior Design",
-        quote: "Beautiful finishes and amazing color options. Our clients love the premium feel of Wallmart decorative paints.",
-        rating: 5,
-    },
-];
+
 
 const Home = () => {
+    const [testimonials, setTestimonials] = useState<{
+        name: string;
+        company: string;
+        industry: string;
+        quote: string;
+        rating: number;
+    }[]>([]);
+
+    useEffect(() => {
+        fetch("http://localhost:8000/api/testimonials.php")
+            .then((res) => res.json())
+            .then((data) => setTestimonials(data))
+            .catch((err) => console.error("Failed to fetch testimonials:", err));
+    }, []);
+
+    const handleReviewAdded = (newReview: any) => {
+        setTestimonials((prev) => [newReview, ...prev]);
+    };
     return (
         <main>
             {/* Hero Section */}
             <Hero
                 title="Welcome to WALLMART PAINTS"
                 subtitle="Premium Paint Solutions"
-                description={`Durability • Performance • Superior Finish — Trusted by industries across India for ${yearsOfExperience}+ years.`}
+                description={`Durability • Performance • Superior Finish — Trusted by industries across India for decade.`}
                 ctaText="View Our Products"
                 ctaLink="/products"
                 backgroundImage={heroHome}
@@ -148,7 +152,7 @@ const Home = () => {
                                 Our products are developed using carefully selected raw materials and strict quality control processes to ensure long-lasting protection and consistent results.
                             </p>
                             <ul className="space-y-3 mb-8">
-                                {[`${yearsOfExperience}+ Years of Experience`, "Pan-India Distribution",].map((item, i) => (
+                                {["A Decade of Experience", "Pan-India Distribution",].map((item, i) => (
                                     <li key={i} className="flex items-center gap-3">
                                         <CheckCircle className="w-5 h-5 text-primary" />
                                         <span className="text-foreground">{item}</span>
@@ -253,10 +257,32 @@ const Home = () => {
                         title="What Our Clients Say"
                         description="Building lasting relationships through quality products and exceptional service."
                     />
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {testimonials.map((testimonial, index) => (
-                            <TestimonialCard key={testimonial.name} {...testimonial} index={index} />
-                        ))}
+                    <div className="flex justify-end mb-8">
+                        <ReviewForm onReviewAdded={handleReviewAdded} />
+                    </div>
+                    <div className="px-12">
+                        <Carousel
+                            opts={{
+                                align: "start",
+                                loop: true,
+                            }}
+                            plugins={[
+                                Autoplay({
+                                    delay: 4000,
+                                }),
+                            ]}
+                            className="w-full"
+                        >
+                            <CarouselContent className="-ml-4 h-full items-stretch">
+                                {testimonials.map((testimonial, index) => (
+                                    <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3 pl-4 h-auto">
+                                        <div className="h-full p-1">
+                                            <TestimonialCard {...testimonial} index={index} />
+                                        </div>
+                                    </CarouselItem>
+                                ))}
+                            </CarouselContent>
+                        </Carousel>
                     </div>
                 </div>
             </section>

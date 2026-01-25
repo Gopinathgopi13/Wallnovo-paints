@@ -45,21 +45,42 @@ const Contact = () => {
     });
     const [submitted, setSubmitted] = useState(false);
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        console.log("Form submitted:", formData);
-        setSubmitted(true);
-        setTimeout(() => {
-            setSubmitted(false);
-            setFormData({
-                name: "",
-                email: "",
-                phone: "",
-                company: "",
-                subject: "",
-                message: "",
+
+        try {
+            // Replace with your actual domain
+            const response = await fetch("https://wallmartpaints.com/send-email.php", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify(formData),
             });
-        }, 3000);
+
+            const result = await response.json();
+            console.log(result);
+
+            if (result.success) {
+                setSubmitted(true);
+                setTimeout(() => {
+                    setSubmitted(false);
+                    setFormData({
+                        name: "",
+                        email: "",
+                        phone: "",
+                        company: "",
+                        subject: "",
+                        message: "",
+                    });
+                }, 3000);
+            } else {
+                alert(result.message || "Something went wrong. Please try again.");
+            }
+        } catch (error) {
+            console.error("Error submitting form:", error);
+            alert("Failed to send message. Please try again later.");
+        }
     };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {

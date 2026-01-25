@@ -24,7 +24,7 @@ const TestimonialCard = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="bg-card rounded-xl p-8 shadow-lg border border-border relative"
+            className="bg-card rounded-xl p-8 shadow-lg border border-border relative h-full flex flex-col"
         >
             {/* Quote Icon */}
             <div className="absolute -top-4 left-8">
@@ -45,10 +45,10 @@ const TestimonialCard = ({
             </div>
 
             {/* Quote */}
-            <p className="text-foreground leading-relaxed mb-6 italic">"{quote}"</p>
+            <p className="text-foreground leading-relaxed mb-6 italic flex-grow line-clamp-5" title={quote}>"{quote}"</p>
 
             {/* Author */}
-            <div className="border-t border-border pt-4">
+            <div className="border-t border-border pt-4 mt-auto">
                 <p className="font-heading font-bold text-foreground">{name}</p>
                 <p className="text-sm text-muted-foreground">{company}</p>
                 <p className="text-xs text-primary mt-1">{industry}</p>

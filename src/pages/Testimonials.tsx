@@ -12,7 +12,7 @@ const testimonials = [
         role: "Project Manager",
         company: "Kumar Constructions Pvt. Ltd.",
         industry: "Construction",
-        quote: "Wallmart Paints has been our trusted partner for over 4 years. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
+        quote: "Wallmart Paints has been our trusted partner for 4+ decade. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
         rating: 5,
     },
     {
@@ -101,7 +101,7 @@ const Testimonials = () => {
                             { value: "500+", label: "Satisfied Clients" },
                             { value: "4.8/5", label: "Average Rating" },
                             { value: "98%", label: "Would Recommend" },
-                            { value: "4+", label: "Years of Trust" },
+                            { value: "Decade", label: "of Trust" },
                         ].map((stat, index) => (
                             <motion.div
                                 key={stat.label}

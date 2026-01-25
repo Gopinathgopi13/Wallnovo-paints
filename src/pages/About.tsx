@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Target, Eye, Award, Users, Factory, Beaker, Shield, CheckCircle } from "lucide-react";
-import { yearsOfExperience } from "@/lib/utils";
+
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
 import CTA from "@/components/CTA";
@@ -31,10 +31,9 @@ const values = [
 ];
 
 const stats = [
-    { value: `${yearsOfExperience}+`, label: "Years Experience" },
+    { value: "Decade", label: "of Experience" },
     { value: "200+", label: "Products" },
     { value: "500+", label: "Happy Clients" },
-    // { value: "2", label: "States Covered" },
 ];
 
 const About = () => {
@@ -44,7 +43,7 @@ const About = () => {
             <Hero
                 title="Building Trust Through Quality"
                 subtitle="About Us"
-                description={`${yearsOfExperience}+ years of excellence in paint manufacturing — committed to innovation, quality, and customer satisfaction.`}
+                description="A decade of excellence in paint manufacturing — committed to innovation, quality, and customer satisfaction."
                 backgroundImage={heroAbout}
                 height="medium"
             />
