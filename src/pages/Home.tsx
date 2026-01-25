@@ -107,7 +107,7 @@ const Home = () => {
     }[]>([]);
 
     useEffect(() => {
-        fetch("http://localhost:8000/api/testimonials.php")
+        fetch("https://wallmartpaints.com/testimonials.php")
             .then((res) => res.json())
             .then((data) => setTestimonials(data))
             .catch((err) => console.error("Failed to fetch testimonials:", err));

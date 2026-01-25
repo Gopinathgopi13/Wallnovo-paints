@@ -54,7 +54,7 @@ export function ReviewForm({ onReviewAdded }: ReviewFormProps) {
     async function onSubmit(values: z.infer<typeof formSchema>) {
         setIsSubmitting(true);
         try {
-            const response = await fetch("http://localhost:8000/api/testimonials.php", {
+            const response = await fetch("https://wallmartpaints.com/testimonials.php", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
