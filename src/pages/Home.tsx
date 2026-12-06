@@ -139,13 +139,13 @@ const Home = () => {
                                 About Wallnovo
                             </p>
                             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                                Start with what you’re painting
+                                Innovation in every coat
                             </h2>
                             <p className="text-muted-foreground leading-relaxed mb-6">
-                                A shaded verandah, a sun-facing compound wall and a busy workshop floor face different conditions. Wallnovo makes paints and coatings for each kind of surface, indoors and out.
+                                Wallnovo Paints develops decorative paints and protective coatings for homes, commercial buildings and industrial sites. We start with what the finish needs to do, from bringing colour to a room to protecting surfaces in demanding environments.
                             </p>
                             <p className="text-muted-foreground leading-relaxed mb-6">
-                                If you’re painting over an older finish or choosing a system for a new site, our team can help you work through surface preparation, primers and topcoats before work begins.
+                                Research and formulation expertise guide what we make. We refine how our products apply and perform, then focus on consistency in manufacturing so customers can rely on the finish.
                             </p>
                             <ul className="space-y-3 mb-8">
                                 {["A decade of experience", "Distribution across India"].map((item, i) => (
