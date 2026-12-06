@@ -89,8 +89,8 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center gap-3">
                                 <Mail className="w-5 h-5 text-primary-light flex-shrink-0" />
-                                <a href="mailto:wallmartpaints@gmail.com" className="text-background/70 hover:text-primary-light transition-colors text-sm">
-                                    Email Wallnovo
+                                <a href="mailto:wallnovopaints@gmail.com" className="text-background/70 hover:text-primary-light transition-colors text-sm">
+                                    wallnovopaints@gmail.com
                                 </a>
                             </li>
                         </ul>

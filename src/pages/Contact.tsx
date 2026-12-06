@@ -19,8 +19,8 @@ const contactInfo = [
     {
         icon: Mail,
         title: "Email",
-        details: ["Email Wallnovo"],
-        action: "mailto:wallmartpaints@gmail.com",
+        details: ["wallnovopaints@gmail.com"],
+        action: "mailto:wallnovopaints@gmail.com",
     },
     {
         icon: MapPin,

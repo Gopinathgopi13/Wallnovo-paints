@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $subject_text = filter_var($data['subject'], FILTER_SANITIZE_STRING);
     $message_text = filter_var($data['message'], FILTER_SANITIZE_STRING);
 
-    $to = "wallmartpaints@gmail.com";
+    $to = "wallnovopaints@gmail.com";
 
     $subject = "New Contact Form Submission: " . $subject_text;
 
@@ -53,7 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $message .= "Subject: " . $subject_text . "\n\n";
     $message .= "Message:\n" . $message_text . "\n";
 
-    $headers = "From: wallmartpaints@gmail.com\r\n";
+    $headers = "From: wallnovopaints@gmail.com\r\n";
     $headers .= "Reply-To: " . $email . "\r\n";
     $headers .= "X-Mailer: PHP/" . phpversion();
     if (mail($to, $subject, $message, $headers)) {
