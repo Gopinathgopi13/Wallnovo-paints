@@ -41,8 +41,8 @@ const About = () => {
         <main>
             {/* Hero Section */}
             <Hero
-                title="About Wallnovo Paints"
-                description="Driven by Innovation. Defined by Performance."
+                subtitle="About Wallnovo Paints"
+                title="Driven by Innovation. Defined by Performance."
                 backgroundImage={heroAbout}
                 height="medium"
             />
@@ -140,7 +140,7 @@ const About = () => {
                             </div>
                             <h3 className="text-2xl font-heading font-bold text-foreground mb-4">Our Vision</h3>
                             <p className="text-muted-foreground leading-relaxed">
-                                To become a trusted name in the coatings industry by delivering innovative, sustainable, and performance-oriented paint solutions.
+                                To be a trusted coatings manufacturer known for turning formulation research into paints that are easy to apply, protect surfaces and perform over time.
                             </p>
                         </motion.div>
 
@@ -156,10 +156,7 @@ const About = () => {
                             </div>
                             <h3 className="text-2xl font-heading font-bold text-foreground mb-4">Our Mission</h3>
                             <p className="text-muted-foreground leading-relaxed">
-                                • To manufacture high-quality paints and coatings<br />
-                                • To maintain consistent product performance<br />
-                                • To offer customized solutions based on customer requirements<br />
-                                • To continuously improve through research and technology
+                                We use research, formulation expertise and quality-focused manufacturing to develop reliable paints and coatings for homes, commercial buildings and industrial sites. We keep improving how our products apply and perform as customer needs and industry expectations evolve.
                             </p>
                         </motion.div>
                     </div>
