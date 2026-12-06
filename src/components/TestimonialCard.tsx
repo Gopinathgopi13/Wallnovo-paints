@@ -18,7 +18,7 @@ const TestimonialCard = ({
     rating,
     index = 0,
 }: TestimonialCardProps) => {
-    const displayQuote = quote.replace(/\bwallmart(?:\s+paints?)?\b/gi, "Wallnova");
+    const displayQuote = quote.replace(/\b(?:wallmart(?:\s+paints?)?|wall\s*nova)\b/gi, "Wallnovo");
 
     return (
         <motion.div

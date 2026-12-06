@@ -12,7 +12,7 @@ const testimonials = [
         role: "Project Manager",
         company: "Kumar Constructions Pvt. Ltd.",
         industry: "Construction",
-        quote: "Wallnova has been our trusted partner for 4+ decade. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
+        quote: "Wallnovo has been our trusted partner for 4+ decade. Their quality and consistency are unmatched in the industry. The technical support team is always available to help with product selection.",
         rating: 5,
     },
     {
@@ -20,7 +20,7 @@ const testimonials = [
         role: "Maintenance Head",
         // company: "TechFab Industries",
         industry: "Manufacturing",
-        quote: "The anti-corrosive coatings from Wallnova have significantly extended the life of our equipment. We've seen a 40% reduction in maintenance costs. Excellent product quality and technical support!",
+        quote: "The anti-corrosive coatings from Wallnovo have significantly extended the life of our equipment. We've seen a 40% reduction in maintenance costs. Excellent product quality and technical support!",
         rating: 5,
     },
     {
@@ -28,7 +28,7 @@ const testimonials = [
         role: "Owner",
         // company: "Patel Interiors",
         industry: "Interior Design",
-        quote: "Beautiful finishes and amazing color options. Our clients love the premium feel of Wallnova decorative paints. The texture range is particularly impressive.",
+        quote: "Beautiful finishes and amazing color options. Our clients love the premium feel of Wallnovo decorative paints. The texture range is particularly impressive.",
         rating: 5,
     },
     {
@@ -36,7 +36,7 @@ const testimonials = [
         role: "Factory Manager",
         company: "AutoParts India",
         industry: "Automotive",
-        quote: "We switched to Wallnova for our factory floor coating two years ago. The epoxy system has held up remarkably well despite heavy forklift traffic. Highly recommended!",
+        quote: "We switched to Wallnovo for our factory floor coating two years ago. The epoxy system has held up remarkably well despite heavy forklift traffic. Highly recommended!",
         rating: 5,
     },
     {
@@ -44,7 +44,7 @@ const testimonials = [
         role: "Architect",
         company: "Design Studio Associates",
         industry: "Architecture",
-        quote: "The color consistency and finish quality of Wallnova paints make them my go-to recommendation for all projects. Their designer range offers unique options for premium spaces.",
+        quote: "The color consistency and finish quality of Wallnovo paints make them my go-to recommendation for all projects. Their designer range offers unique options for premium spaces.",
         rating: 4,
     },
     {
@@ -52,7 +52,7 @@ const testimonials = [
         role: "Procurement Head",
         company: "BuildRight Constructions",
         industry: "Real Estate",
-        quote: "Reliable supply chain and competitive pricing without compromising on quality. Wallnova has been instrumental in our project success across multiple sites.",
+        quote: "Reliable supply chain and competitive pricing without compromising on quality. Wallnovo has been instrumental in our project success across multiple sites.",
         rating: 5,
     },
     {
@@ -60,7 +60,7 @@ const testimonials = [
         role: "Operations Director",
         company: "Pharma Facilities Ltd.",
         industry: "Pharmaceutical",
-        quote: "For our cleanroom and hygienic areas, Wallnova's specialty coatings have met all our stringent requirements. Their technical team understood our needs perfectly.",
+        quote: "For our cleanroom and hygienic areas, Wallnovo's specialty coatings have met all our stringent requirements. Their technical team understood our needs perfectly.",
         rating: 5,
     },
     {
@@ -68,7 +68,7 @@ const testimonials = [
         role: "Chief Engineer",
         company: "Steel Fabricators Co.",
         industry: "Engineering",
-        quote: "The zinc-rich primers and industrial topcoats from Wallnova provide excellent protection for our fabricated structures. We've seen significant improvement in coating longevity.",
+        quote: "The zinc-rich primers and industrial topcoats from Wallnovo provide excellent protection for our fabricated structures. We've seen significant improvement in coating longevity.",
         rating: 5,
     },
     {
@@ -88,7 +88,7 @@ const Testimonials = () => {
             <Hero
                 title="Trusted by Industry Leaders"
                 subtitle="Testimonials"
-                description="Hear what our clients say about their experience with Wallnova."
+                description="Hear what our clients say about their experience with Wallnovo."
                 backgroundImage={heroAbout}
                 height="medium"
             />
@@ -127,7 +127,7 @@ const Testimonials = () => {
                     <SectionTitle
                         subtitle="Client Feedback"
                         title="What Our Partners Say"
-                        description="Real experiences from businesses across India who trust Wallnova for their coating needs."
+                        description="Real experiences from businesses across India who trust Wallnovo for their coating needs."
                     />
 
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
@@ -187,7 +187,7 @@ const Testimonials = () => {
                     >
                         <Quote className="w-16 h-16 text-primary/20 mx-auto mb-6" />
                         <p className="text-2xl md:text-3xl font-heading text-foreground leading-relaxed mb-8">
-                            "Partnering with Wallnova was one of the best decisions for our construction business.
+                            "Partnering with Wallnovo was one of the best decisions for our construction business.
                             Their commitment to quality and customer service has helped us deliver excellence to our clients consistently."
                         </p>
                         <div>
@@ -206,7 +206,7 @@ const Testimonials = () => {
             {/* CTA */}
             <CTA
                 title="Join Our Growing Family of Satisfied Clients"
-                description="Experience the Wallnova difference — quality products, expert support, and lasting relationships."
+                description="Experience the Wallnovo difference — quality products, expert support, and lasting relationships."
                 primaryText="Get in Touch"
                 primaryLink="/contact"
             />

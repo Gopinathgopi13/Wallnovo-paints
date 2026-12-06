@@ -91,7 +91,7 @@ export function ReviewForm({ onReviewAdded }: ReviewFormProps) {
                 <DialogHeader>
                     <DialogTitle>Write a Review</DialogTitle>
                     <DialogDescription>
-                        Share your experience with Wallnova.
+                        Share your experience with Wallnovo.
                     </DialogDescription>
                 </DialogHeader>
                 <Form {...form}>

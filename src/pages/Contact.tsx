@@ -19,7 +19,7 @@ const contactInfo = [
     {
         icon: Mail,
         title: "Email",
-        details: ["Email Wallnova"],
+        details: ["Email Wallnovo"],
         action: "mailto:wallmartpaints@gmail.com",
     },
     {

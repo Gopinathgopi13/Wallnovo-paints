@@ -90,7 +90,7 @@ const Footer = () => {
                             <li className="flex items-center gap-3">
                                 <Mail className="w-5 h-5 text-primary-light flex-shrink-0" />
                                 <a href="mailto:wallmartpaints@gmail.com" className="text-background/70 hover:text-primary-light transition-colors text-sm">
-                                    Email Wallnova
+                                    Email Wallnovo
                                 </a>
                             </li>
                         </ul>
@@ -100,7 +100,7 @@ const Footer = () => {
                 {/* Bottom Bar */}
                 <div className="mt-6 border-t border-background/10 pt-4">
                     <p className="text-background/50 text-sm">
-                        © {new Date().getFullYear()} Wallnova. All rights reserved.
+                        © {new Date().getFullYear()} Wallnovo. All rights reserved.
                     </p>
                     {/* <div className="flex gap-6">
                         <a href="#" className="text-background/50 hover:text-primary-light transition-colors text-sm">

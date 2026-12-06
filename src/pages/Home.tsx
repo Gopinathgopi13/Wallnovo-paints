@@ -27,7 +27,7 @@ import ProductCard from "@/components/ProductCard";
 import TestimonialCard from "@/components/TestimonialCard";
 import CTA from "@/components/CTA";
 
-import heroHome from "@/assets/hero-wallnova-paint-roller.jpg";
+import heroHome from "@/assets/hero-wallnovo-paint-roller.jpg";
 import productDecorative from "@/assets/product-decorative.jpg";
 import productIndustrial from "@/assets/product-industrial.jpg";
 import productSpecialty from "@/assets/product-specialty.jpg";
@@ -121,12 +121,12 @@ const Home = () => {
             <Hero
                 title="A fresh coat changes the way a space feels"
                 subtitle="Paints & coatings"
-                description="Bring colour to the rooms you live in and protect the surfaces you rely on. Explore Wallnova interior paints, exterior finishes and industrial coatings."
+                description="Bring colour to the rooms you live in and protect the surfaces you rely on. Explore Wallnovo interior paints, exterior finishes and industrial coatings."
                 ctaText="Explore Paints & Coatings"
                 ctaLink="/products"
                 backgroundImage={heroHome}
                 height="medium"
-                overlayClassName="bg-gradient-to-r from-black/80 via-black/55 to-black/30 md:to-black/5"
+                overlayClassName="bg-gradient-to-r from-slate-950/75 via-slate-950/55 to-slate-950/35 md:from-slate-950/40 md:via-slate-950/30 md:to-transparent"
             />
 
 
@@ -136,13 +136,13 @@ const Home = () => {
                     <div className="grid items-start gap-7 lg:grid-cols-2 lg:gap-10">
                         <div>
                             <p className="text-primary font-medium mb-3 tracking-wide uppercase text-sm">
-                                About Wallnova
+                                About Wallnovo
                             </p>
                             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
                                 Start with what you’re painting
                             </h2>
                             <p className="text-muted-foreground leading-relaxed mb-6">
-                                A shaded verandah, a sun-facing compound wall and a busy workshop floor face different conditions. Wallnova makes paints and coatings for each kind of surface, indoors and out.
+                                A shaded verandah, a sun-facing compound wall and a busy workshop floor face different conditions. Wallnovo makes paints and coatings for each kind of surface, indoors and out.
                             </p>
                             <p className="text-muted-foreground leading-relaxed mb-6">
                                 If you’re painting over an older finish or choosing a system for a new site, our team can help you work through surface preparation, primers and topcoats before work begins.
@@ -157,7 +157,7 @@ const Home = () => {
                             </ul>
                             <Button asChild className="bg-gradient-primary hover:opacity-90">
                                 <Link to="/about">
-                                    About Wallnova
+                                    About Wallnovo
                                     <ArrowRight className="ml-2 w-5 h-5" />
                                 </Link>
                             </Button>
@@ -244,7 +244,7 @@ const Home = () => {
                 <div className="container-custom">
                     <SectionTitle
                         title="What Our Clients Say"
-                        description="See what customers say about using Wallnova paints and coatings on their projects."
+                        description="See what customers say about using Wallnovo paints and coatings on their projects."
                     />
                     <div className="flex justify-end mb-5">
                         <ReviewForm onReviewAdded={handleReviewAdded} />

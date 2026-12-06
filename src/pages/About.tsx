@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Target, Eye, Award, Users, Factory, Beaker, Shield, CheckCircle } from "lucide-react";
+import { Target, Eye, Award, Users, Factory, Beaker, Shield } from "lucide-react";
 
 import Hero from "@/components/Hero";
 import SectionTitle from "@/components/SectionTitle";
@@ -41,9 +41,8 @@ const About = () => {
         <main>
             {/* Hero Section */}
             <Hero
-                title="Building Trust Through Quality"
-                subtitle="About Us"
-                description="A decade of excellence in paint manufacturing — committed to innovation, quality, and customer satisfaction."
+                title="About Wallnovo Paints"
+                description="Driven by Innovation. Defined by Performance."
                 backgroundImage={heroAbout}
                 height="medium"
             />
@@ -80,29 +79,27 @@ const About = () => {
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                         >
-                            <SectionTitle
-                                subtitle="Our Story"
-                                title="A Legacy of Excellence"
-                                align="left"
-                            />
-                            <p className="text-muted-foreground leading-relaxed mb-6">
-                                Wallnova is a professionally managed paint manufacturing company with a strong focus on research-driven formulations and customer-specific solutions. Backed by deep technical knowledge in coatings, we serve a wide range of industries across India.
-                            </p>
-                            <p className="text-muted-foreground leading-relaxed mb-6">
-                                We believe in building long-term partnerships by delivering reliable products, technical support, and consistent quality.
-                            </p>
-                            <p className="text-muted-foreground leading-relaxed mb-6">
-                                Quality is at the core of everything we do. Our manufacturing process follows strict quality control measures at every stage—from raw material selection to finished product testing. Each batch is tested to ensure performance, durability, and compliance with industry standards.
-                                innovative formulations that meet evolving market demands.
-                            </p>
-                            <ul className="space-y-3">
-                                {["ISO 9001:2015 Certified", "Modern R&D Laboratory", "Quality Testing at Every Stage", "Sustainable Manufacturing Practices"].map((item, i) => (
-                                    <li key={i} className="flex items-center gap-3">
-                                        <CheckCircle className="w-5 h-5 text-primary flex-shrink-0" />
-                                        <span className="text-foreground">{item}</span>
-                                    </li>
-                                ))}
-                            </ul>
+                            <SectionTitle title="Our approach" align="left" />
+                            <div className="space-y-4 leading-relaxed text-muted-foreground">
+                                <p className="text-lg font-medium text-foreground">
+                                    At Wallnovo Paints, we believe that paint is more than just colour – it is protection, performance and the art of transforming spaces.
+                                </p>
+                                <p>
+                                    We are a paint and coatings manufacturing company committed to developing innovative, reliable and performance-driven solutions for residential, commercial and industrial applications.
+                                </p>
+                                <p>
+                                    Built on a foundation of technical expertise, formulation innovation and manufacturing knowledge, we strive to deliver products that combine superior application properties, lasting performance and exceptional value.
+                                </p>
+                                <p>
+                                    Our approach goes beyond conventional paint manufacturing. Through continuous research, product development and quality-focused manufacturing, we aim to create coating solutions that meet evolving customer needs and industry expectations.
+                                </p>
+                                <p>
+                                    From beautiful living spaces to demanding industrial environments, Wallnovo is committed to bringing technology, quality and confidence to every coat.
+                                </p>
+                                <p className="border-t border-border pt-4 font-semibold text-primary">
+                                    Wallnovo Paints – Innovation in Every Coat. Excellence in Every Finish.
+                                </p>
+                            </div>
                         </motion.div>
 
                         <motion.div
@@ -237,7 +234,7 @@ const About = () => {
             {/* CTA */}
             <CTA
                 title="Want to Partner With Us?"
-                description="Join our network of satisfied clients and experience the Wallnova difference."
+                description="Join our network of satisfied clients and experience the Wallnovo difference."
                 primaryText="Contact Our Team"
                 primaryLink="/contact"
             />
