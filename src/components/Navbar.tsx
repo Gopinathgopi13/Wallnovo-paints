@@ -36,7 +36,7 @@ const Navbar = () => {
                         alt="WALLNOVO"
                         width={1280}
                         height={853}
-                        className="h-[60px] w-auto object-contain sm:h-[62px]"
+                        className="h-[60px] w-auto origin-left object-contain max-sm:scale-125 sm:h-[62px]"
                     />
                 </Link>
 
