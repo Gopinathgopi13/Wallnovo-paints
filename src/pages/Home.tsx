@@ -119,11 +119,13 @@ const Home = () => {
         <main>
             {/* Hero Section */}
             <Hero
-                title="A fresh coat changes the way a space feels"
-                subtitle="Paints & coatings"
-                description="Bring colour to the rooms you live in and protect the surfaces you rely on. Explore Wallnovo interior paints, exterior finishes and industrial coatings."
-                ctaText="Explore Paints & Coatings"
+                title="Innovation in Every Coat. Excellence in Every Finish."
+                subtitle="Wallnovo Paints"
+                description="Advanced Paints & Coatings for Residential, Commercial and Industrial Applications."
+                ctaText="Explore Our Products"
                 ctaLink="/products"
+                secondaryCtaText="Discover Wallnovo"
+                secondaryCtaLink="/about"
                 backgroundImage={heroHome}
                 height="medium"
                 overlayClassName="bg-gradient-to-r from-slate-950/75 via-slate-950/55 to-slate-950/35 md:from-slate-950/40 md:via-slate-950/30 md:to-transparent"
@@ -139,7 +141,7 @@ const Home = () => {
                                 About Wallnovo
                             </p>
                             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
-                                Innovation in every coat
+                                How we develop our paints and coatings
                             </h2>
                             <p className="text-muted-foreground leading-relaxed mb-6">
                                 Wallnovo Paints develops decorative paints and protective coatings for homes, commercial buildings and industrial sites. We start with what the finish needs to do, from bringing colour to a room to protecting surfaces in demanding environments.

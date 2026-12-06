@@ -9,6 +9,8 @@ interface HeroProps {
     description?: string;
     ctaText?: string;
     ctaLink?: string;
+    secondaryCtaText?: string;
+    secondaryCtaLink?: string;
     backgroundImage: string;
     overlay?: boolean;
     overlayClassName?: string;
@@ -22,6 +24,8 @@ const Hero = ({
     description,
     ctaText,
     ctaLink = "/products",
+    secondaryCtaText = "Contact Us",
+    secondaryCtaLink = "/contact",
     backgroundImage,
     overlay = true,
     overlayClassName = "bg-gradient-to-br from-slate-950/95 via-slate-950/70 to-slate-950/40",
@@ -107,7 +111,7 @@ const Hero = ({
                                 variant="outline"
                                 className="border-white/40 bg-transparent text-white hover:bg-white/15 hover:text-white rounded-lg px-6"
                             >
-                                <Link to="/contact">Contact Us</Link>
+                                <Link to={secondaryCtaLink}>{secondaryCtaText}</Link>
                             </Button>
                         </motion.div>
                     )}
